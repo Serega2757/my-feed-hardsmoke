@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 30.11.2026 18:05:28 (Europe/Kyiv) | офферів: 15576, в наявності: 6806, немає: 8770 -->
-<yml_catalog date="2026-11-30 18:05">
+<!-- Сформовано: 30.11.2026 18:33:48 (Europe/Kyiv) | офферів: 15576, в наявності: 6806, немає: 8770 -->
+<yml_catalog date="2026-11-30 18:33">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -8774,7 +8774,7 @@
 </offer>
 <offer id="27225" available="false">
 <url>https://hardsmoke.store/nabor-dlya-samozamesa-elfliq-pink-grapefruit-rozovyiy-greypfrut-50-mg-30-ml</url>
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/27225-800x800.png</picture>
@@ -171544,7 +171544,7 @@
 <name>Заливка ELFLIQ 30/50мг Pina Colada</name>
 </offer>
 <offer id="dub-hd27225" available="false">
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27225</vendorCode>
