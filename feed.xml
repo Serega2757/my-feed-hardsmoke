@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 01.12.2026 11:39:48 (Europe/Kyiv) | офферів: 15576, в наявності: 6803, немає: 8773 -->
-<yml_catalog date="2026-12-01 11:39">
+<!-- Сформовано: 01.12.2026 12:05:47 (Europe/Kyiv) | офферів: 15576, в наявності: 6802, немає: 8774 -->
+<yml_catalog date="2026-12-01 12:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -168213,14 +168213,14 @@
 <quantity>100</quantity>
 <name>Заливка Chaser For Pods 30/65 Blue Raspberry</name>
 </offer>
-<offer id="dub-char-30-65-36" available="true">
+<offer id="dub-char-30-65-36" available="false">
 <price>168</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-char-30-65-36</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>25486</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Chaser For Pods 30/65 Blueberry Menthol</name>
 </offer>
 <offer id="dub-char-30-65-19" available="false">
@@ -184714,7 +184714,7 @@
 <name>Дудка 23000 GH Gummy Bears</name>
 </offer>
 <offer id="dub-ws83959-46" available="false">
-<price>440</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-46</vendorCode>
@@ -184854,7 +184854,7 @@
 <name>Дудка 23000 GH Pink Lemonade</name>
 </offer>
 <offer id="dub-ws83959-49" available="false">
-<price>440</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-49</vendorCode>
@@ -184884,7 +184884,7 @@
 <name>Дудка 23000 GH Skittle</name>
 </offer>
 <offer id="dub-ws83959-33" available="false">
-<price>440</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-33</vendorCode>
@@ -184914,7 +184914,7 @@
 <name>Дудка 23000 GH Blueberry Cherry Cranberry</name>
 </offer>
 <offer id="dub-ws83959-38" available="false">
-<price>610</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-38</vendorCode>
@@ -185584,7 +185584,7 @@
 <name>Дудка D3 25000 Peach Berries</name>
 </offer>
 <offer id="dub-ws23152-9-1" available="false">
-<price>575</price>
+<price>695</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-9-1</vendorCode>
