@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 02.12.2026 17:38:01 (Europe/Kyiv) | офферів: 15576, в наявності: 6853, немає: 8723 -->
-<yml_catalog date="2026-12-02 17:38">
+<!-- Сформовано: 02.12.2026 18:05:55 (Europe/Kyiv) | офферів: 15576, в наявності: 6854, немає: 8722 -->
+<yml_catalog date="2026-12-02 18:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -72810,16 +72810,16 @@
 <name>Тютюн Arawak Light Лайм (250 г)</name>
 <description><![CDATA[<h2>Тютюн Arawak Light Лайм (250 г) для кальяну</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p>Найпопулярнішим серед поціновувачів димного відпочинку є Тютюн Arawak Light Лайм (250 г) від Arawak. Основа кальянної заправки — це тютюновий лист Virginia високої якості, а також натуральні ароматизатори, патока та чистий гліцерин. Завдяки цьому тютюн має насичений смак Лайм, приємний аромат і здатний утворювати густий дим.</p> <p>Основні характеристики:</p> <ul> <li>Міцність: Легкий — м'яка дія на горло, підходить як для новачків, так і для досвідчених курців.</li> <li>Смак: Лайм – для гурманів кальянокуріння;</li> <li>Жаростійкість: Середня — тютюн стійкий до дії жару, що дозволяє довше насолоджуватися курінням.</li> <li>Вага: 250 г – знахідка для будь-якої компанії.</li> </ul> </div> <img alt="Купити Тютюн Arawak Light Лайм (250 г) недорого" src="/images/tabak_1.png"> </img></div> <h2>Переваги кальянного тютюну від Arawak:</h2> <div class="text-block-wrap"> <img alt="Тютюн Arawak Light Лайм (250 г) з доставкою від Hardsmoke" src="/images/tabak_2.jpg"> <div> <ul> <li>Інтенсивне зволоження: Лист добре просочений і досить вологий, що забезпечує рівномірне горіння.</li> <li>Висока якісна основа: Використання тютюнового листа Virginia гарантує високу якість куріння.</li> <li>Густий дим: При курінні формується рясна хмара диму, що посилює задоволення від процесу.</li> </ul> </div> </img></div> <h2>Як купити Тютюн Arawak Light Лайм (250 г) на HardSmoke</h2> <div clas]]></description>
 </offer>
-<offer id="9575" available="true">
+<offer id="9575" available="false">
 <url>https://hardsmoke.store/tabak-arawak-light-laym-40-g</url>
 <price>99</price>
 <currencyId>UAH</currencyId>
 <categoryId>5</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/9575-400x400.png</picture>
 <vendorCode>hd9575</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>9575</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Тютюн Arawak Light Лайм (40 г)</name>
 <description><![CDATA[<h2>Тютюн Arawak Light Лайм (40 г) для кальяну</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p>Найпопулярнішим серед поціновувачів димного відпочинку є Тютюн Arawak Light Лайм (40 г) від Arawak. Основа кальянної заправки — це тютюновий лист Virginia високої якості, а також натуральні ароматизатори, патока та чистий гліцерин. Завдяки цьому тютюн має насичений смак Лайм, приємний аромат і здатний утворювати густий дим.</p> <p>Основні характеристики:</p> <ul> <li>Міцність: Легкий — м'яка дія на горло, підходить як для новачків, так і для досвідчених курців.</li> <li>Смак: Лайм – для гурманів кальянокуріння;</li> <li>Жаростійкість: Середня — тютюн стійкий до дії жару, що дозволяє довше насолоджуватися курінням.</li> <li>Вага: 40 г – знахідка для будь-якої компанії.</li> </ul> </div> <img alt="Купити Тютюн Arawak Light Лайм (40 г) недорого" src="/images/tabak_1.png"> </img></div> <h2>Переваги кальянного тютюну від Arawak:</h2> <div class="text-block-wrap"> <img alt="Тютюн Arawak Light Лайм (40 г) з доставкою від Hardsmoke" src="/images/tabak_2.jpg"> <div> <ul> <li>Інтенсивне зволоження: Лист добре просочений і досить вологий, що забезпечує рівномірне горіння.</li> <li>Висока якісна основа: Використання тютюнового листа Virginia гарантує високу якість куріння.</li> <li>Густий дим: При курінні формується рясна хмара диму, що посилює задоволення від процесу.</li> </ul> </div> </img></div> <h2>Як купити Тютюн Arawak Light Лайм (40 г) на HardSmoke</h2> <div class="tex]]></description>
 </offer>
@@ -180173,14 +180173,14 @@
 <quantity>100</quantity>
 <name>Заливка Octobar NFT 10/50 Passion Guava</name>
 </offer>
-<offer id="dub-hd27882" available="false">
+<offer id="dub-hd27882" available="true">
 <price>67</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27882</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>27882</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Заливка Octobar NFT 10/50 Peach Papaya Lime</name>
 </offer>
 <offer id="dub-octob-10-9" available="true">
@@ -180203,14 +180203,14 @@
 <quantity>100</quantity>
 <name>Заливка Octobar NFT 10/50 Polar Mint Ice</name>
 </offer>
-<offer id="dub-hd27885" available="false">
+<offer id="dub-hd27885" available="true">
 <price>67</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27885</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>27885</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Заливка Octobar NFT 10/50 Sour Apple</name>
 </offer>
 <offer id="dub-hd27886" available="true">
