@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 04.12.2026 07:04:37 (Europe/Kyiv) | офферів: 15576, в наявності: 6996, немає: 8580 -->
-<yml_catalog date="2026-12-04 07:04">
+<!-- Сформовано: 04.12.2026 07:35:08 (Europe/Kyiv) | офферів: 15576, в наявності: 6997, немає: 8579 -->
+<yml_catalog date="2026-12-04 07:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -185553,14 +185553,14 @@
 <quantity>0</quantity>
 <name>Дудка D3 25000 Blackberry Pomegranate Cherry</name>
 </offer>
-<offer id="dub-ws23152-19" available="false">
-<price>498</price>
+<offer id="dub-ws23152-19" available="true">
+<price>695</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-19</vendorCode>
-<available>false</available>
-<supplierCode>26880</supplierCode>
-<quantity>0</quantity>
+<available>true</available>
+<supplierCode>ws23152-19</supplierCode>
+<quantity>100</quantity>
 <name>Дудка D3 25000 Blackberry Cranberry</name>
 </offer>
 <offer id="dub-ws23152-12" available="true">
