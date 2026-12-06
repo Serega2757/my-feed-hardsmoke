@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 06.12.2026 11:03:47 (Europe/Kyiv) | офферів: 15576, в наявності: 6945, немає: 8631 -->
-<yml_catalog date="2026-12-06 11:03">
+<!-- Сформовано: 06.12.2026 11:35:06 (Europe/Kyiv) | офферів: 15576, в наявності: 6942, немає: 8634 -->
+<yml_catalog date="2026-12-06 11:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184773,14 +184773,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Double Apple</name>
 </offer>
-<offer id="dub-ws83959-11" available="true">
-<price>690</price>
+<offer id="dub-ws83959-11" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-11</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-11</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26318</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Strawberry Banana</name>
 </offer>
 <offer id="dub-ws83959-29" available="false">
@@ -185503,14 +185503,14 @@
 <quantity>0</quantity>
 <name>Дудка D3 25000 Kiwi Pineapple Ice</name>
 </offer>
-<offer id="dub-ws23152-7" available="true">
-<price>695</price>
+<offer id="dub-ws23152-7" available="false">
+<price>498</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-7</vendorCode>
-<available>true</available>
-<supplierCode>ws23152-7</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26889</supplierCode>
+<quantity>0</quantity>
 <name>Дудка D3 25000 Kiwi Passion Fruit Guava</name>
 </offer>
 <offer id="dub-ws23152-24" available="false">
@@ -185563,14 +185563,14 @@
 <quantity>100</quantity>
 <name>Дудка D3 25000 Blackberry Cranberry</name>
 </offer>
-<offer id="dub-ws23152-12" available="true">
-<price>695</price>
+<offer id="dub-ws23152-12" available="false">
+<price>498</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-12</vendorCode>
-<available>true</available>
-<supplierCode>ws23152-12</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26894</supplierCode>
+<quantity>0</quantity>
 <name>Дудка D3 25000 Peach Ice</name>
 </offer>
 <offer id="dub-ws23152-11" available="false">
