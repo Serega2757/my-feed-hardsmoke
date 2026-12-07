@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 07.12.2026 13:05:33 (Europe/Kyiv) | офферів: 15576, в наявності: 6902, немає: 8674 -->
-<yml_catalog date="2026-12-07 13:05">
+<!-- Сформовано: 07.12.2026 13:34:14 (Europe/Kyiv) | офферів: 15576, в наявності: 6902, немає: 8674 -->
+<yml_catalog date="2026-12-07 13:34">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184543,14 +184543,14 @@
 <quantity>100</quantity>
 <name>Дудка 23000 GH Green Plum Sour Lime</name>
 </offer>
-<offer id="dub-ws83959-4" available="true">
-<price>690</price>
+<offer id="dub-ws83959-4" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-4</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-4</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26313</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Green Apple Ice</name>
 </offer>
 <offer id="dub-ws83959-13" available="false">
@@ -185483,14 +185483,14 @@
 <quantity>0</quantity>
 <name>Дудка D3 25000 Watermelon Ice</name>
 </offer>
-<offer id="dub-ws23152-15" available="false">
-<price>498</price>
+<offer id="dub-ws23152-15" available="true">
+<price>695</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-15</vendorCode>
-<available>false</available>
-<supplierCode>26901</supplierCode>
-<quantity>0</quantity>
+<available>true</available>
+<supplierCode>ws23152-15</supplierCode>
+<quantity>100</quantity>
 <name>Дудка D3 25000 Watermelon Bubble Gum</name>
 </offer>
 <offer id="dub-ws23152-8" available="false">
