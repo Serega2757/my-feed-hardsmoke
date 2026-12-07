@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 07.12.2026 02:51:35 (Europe/Kyiv) | офферів: 15576, в наявності: 6916, немає: 8660 -->
-<yml_catalog date="2026-12-07 02:51">
+<!-- Сформовано: 07.12.2026 03:05:42 (Europe/Kyiv) | офферів: 15576, в наявності: 6914, немає: 8662 -->
+<yml_catalog date="2026-12-07 03:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -93571,16 +93571,16 @@
 <name>Тютюн Fusion Classic Ice Lemon (Лимон Лід, 100 г)</name>
 <description><![CDATA[<h2>Тютюн Fusion Classic Ice Lemon (Лимон Лід, 100 г) для кальяну</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p>Найпопулярнішим серед поціновувачів димного відпочинку є Тютюн Fusion Classic Ice Lemon (Лимон Лід, 100 г) від Fusion. Основа кальянної заправки — це тютюновий лист Burley високої якості, а також натуральні ароматизатори, патока та чистий гліцерин. Завдяки цьому тютюн має насичений смак Лід/Холодок, Лимон, приємний аромат і здатний утворювати густий дим.</p> <p>Основні характеристики:</p> <ul> <li>Міцність: Міцний — м'яка дія на горло, підходить як для новачків, так і для досвідчених курців.</li> <li>Смак: Лід/Холодок, Лимон – для гурманів кальянокуріння;</li> <li>Жаростійкість: Висока — тютюн стійкий до дії жару, що дозволяє довше насолоджуватися курінням.</li> <li>Вага: 100 г – знахідка для будь-якої компанії.</li> </ul> </div> <img alt="Купити Тютюн Fusion Classic Ice Lemon (Лимон Лід, 100 г) недорого" src="/images/tabak_1.png"> </img></div> <h2>Переваги кальянного тютюну від Fusion:</h2> <div class="text-block-wrap"> <img alt="Тютюн Fusion Classic Ice Lemon (Лимон Лід, 100 г) з доставкою від Hardsmoke" src="/images/tabak_2.jpg"> <div> <ul> <li>Інтенсивне зволоження: Лист добре просочений і досить вологий, що забезпечує рівномірне горіння.</li> <li>Висока якісна основа: Використання тютюнового листа Burley гарантує високу якість куріння.</li> <li>Густий дим: При курінні формується рясна хмара диму, що посилює задоволення від процесу.</li> </ul]]></description>
 </offer>
-<offer id="3852" available="true">
+<offer id="3852" available="false">
 <url>https://hardsmoke.store/tabak-fusion-classic-ice-melon-dyinya-led-100-g</url>
 <price>89</price>
 <currencyId>UAH</currencyId>
 <categoryId>5</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/3852-400x400.png</picture>
 <vendorCode>hd3852</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>3852</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Тютюн Fusion Classic Ice Melon (Диня Лід, 100 г)</name>
 <description><![CDATA[<h2>Тютюн Fusion Classic Ice Melon (Диня Лід, 100 г) для кальяну</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p>Найпопулярнішим серед поціновувачів димного відпочинку є Тютюн Fusion Classic Ice Melon (Диня Лід, 100 г) від Fusion. Основа кальянної заправки — це тютюновий лист Burley високої якості, а також натуральні ароматизатори, патока та чистий гліцерин. Завдяки цьому тютюн має насичений смак Диня, Лід/Холодок, приємний аромат і здатний утворювати густий дим.</p> <p>Основні характеристики:</p> <ul> <li>Міцність: Міцний — м'яка дія на горло, підходить як для новачків, так і для досвідчених курців.</li> <li>Смак: Диня, Лід/Холодок – для гурманів кальянокуріння;</li> <li>Жаростійкість: Висока — тютюн стійкий до дії жару, що дозволяє довше насолоджуватися курінням.</li> <li>Вага: 100 г – знахідка для будь-якої компанії.</li> </ul> </div> <img alt="Купити Тютюн Fusion Classic Ice Melon (Диня Лід, 100 г) недорого" src="/images/tabak_1.png"> </img></div> <h2>Переваги кальянного тютюну від Fusion:</h2> <div class="text-block-wrap"> <img alt="Тютюн Fusion Classic Ice Melon (Диня Лід, 100 г) з доставкою від Hardsmoke" src="/images/tabak_2.jpg"> <div> <ul> <li>Інтенсивне зволоження: Лист добре просочений і досить вологий, що забезпечує рівномірне горіння.</li> <li>Висока якісна основа: Використання тютюнового листа Burley гарантує високу якість куріння.</li> <li>Густий дим: При курінні формується рясна хмара диму, що посилює задоволення від процесу.</li> </ul> </di]]></description>
 </offer>
@@ -173443,14 +173443,14 @@
 <quantity>100</quantity>
 <name>Заливка Flavorlab FL350 MINI 15 Pomergranate Lemonade</name>
 </offer>
-<offer id="dub-fl-mini-15-10" available="true">
+<offer id="dub-fl-mini-15-10" available="false">
 <price>87</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-fl-mini-15-10</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>24444</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Flavorlab FL350 MINI 15 Strawberry Apricot Mango</name>
 </offer>
 <offer id="dub-fl-mini-15-11" available="true">
