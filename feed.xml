@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 07.12.2026 07:05:43 (Europe/Kyiv) | офферів: 15576, в наявності: 6914, немає: 8662 -->
-<yml_catalog date="2026-12-07 07:05">
+<!-- Сформовано: 07.12.2026 07:35:29 (Europe/Kyiv) | офферів: 15576, в наявності: 6906, немає: 8670 -->
+<yml_catalog date="2026-12-07 07:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184483,14 +184483,14 @@
 <quantity>100</quantity>
 <name>Дудка 23000 GH Grape Ice</name>
 </offer>
-<offer id="dub-ws83959-2" available="true">
-<price>685</price>
+<offer id="dub-ws83959-2" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-2</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-2</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26311</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Cherry Cola</name>
 </offer>
 <offer id="dub-ws83959-39" available="false">
@@ -184553,14 +184553,14 @@
 <quantity>100</quantity>
 <name>Дудка 23000 GH Green Apple Ice</name>
 </offer>
-<offer id="dub-ws83959-13" available="true">
-<price>690</price>
+<offer id="dub-ws83959-13" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-13</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-13</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26320</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Watermelon Cherry</name>
 </offer>
 <offer id="dub-ws83959-25" available="false">
@@ -184573,14 +184573,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Watermelon Lemon</name>
 </offer>
-<offer id="dub-ws83959-14" available="true">
-<price>690</price>
+<offer id="dub-ws83959-14" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-14</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-14</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26321</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Watermelon Ice</name>
 </offer>
 <offer id="dub-ws83959-24" available="false">
@@ -184673,14 +184673,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Lemon Lime</name>
 </offer>
-<offer id="dub-ws83959-9" available="true">
-<price>690</price>
+<offer id="dub-ws83959-9" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-9</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-9</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26316</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Raspberry Watermelon Lemon</name>
 </offer>
 <offer id="dub-ws83959-21" available="false">
@@ -184743,14 +184743,14 @@
 <quantity>100</quantity>
 <name>Дудка 23000 GH Peach Ice</name>
 </offer>
-<offer id="dub-ws83959-22" available="true">
-<price>685</price>
+<offer id="dub-ws83959-22" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-22</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-22</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>27940</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Peach Berries</name>
 </offer>
 <offer id="dub-ws83959-18" available="false">
@@ -184803,24 +184803,24 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Strawberry Ice</name>
 </offer>
-<offer id="dub-ws83959-12" available="true">
-<price>690</price>
+<offer id="dub-ws83959-12" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-12</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-12</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26319</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Strawberry Watermelon Bubblegum</name>
 </offer>
-<offer id="dub-ws83959-7" available="true">
-<price>690</price>
+<offer id="dub-ws83959-7" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-7</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-7</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26875</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Polar Mint</name>
 </offer>
 <offer id="dub-ws83959-51" available="false">
@@ -184963,14 +184963,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Fizzy Cherry</name>
 </offer>
-<offer id="dub-ws83959" available="true">
-<price>685</price>
+<offer id="dub-ws83959" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959</vendorCode>
-<available>true</available>
-<supplierCode>ws83959</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26309</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Apple Pear</name>
 </offer>
 <offer id="dub-ws83959-30" available="false">
