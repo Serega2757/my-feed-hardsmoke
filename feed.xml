@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 07.12.2026 19:05:29 (Europe/Kyiv) | офферів: 15576, в наявності: 6874, немає: 8702 -->
-<yml_catalog date="2026-12-07 19:05">
+<!-- Сформовано: 07.12.2026 19:33:23 (Europe/Kyiv) | офферів: 15576, в наявності: 6872, немає: 8704 -->
+<yml_catalog date="2026-12-07 19:33">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -185463,14 +185463,14 @@
 <quantity>100</quantity>
 <name>Дудка D3 25000 Grape Mint</name>
 </offer>
-<offer id="dub-ws23152-17" available="true">
-<price>695</price>
+<offer id="dub-ws23152-17" available="false">
+<price>498</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-17</vendorCode>
-<available>true</available>
-<supplierCode>ws23152-17</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26903</supplierCode>
+<quantity>0</quantity>
 <name>Дудка D3 25000 Watermelon Lemon</name>
 </offer>
 <offer id="dub-ws23152-16" available="false">
@@ -185643,14 +185643,14 @@
 <quantity>0</quantity>
 <name>Дудка D3 25000 Strawberry Ice</name>
 </offer>
-<offer id="dub-ws23152-27" available="true">
-<price>695</price>
+<offer id="dub-ws23152-27" available="false">
+<price>498</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws23152-27</vendorCode>
-<available>true</available>
-<supplierCode>ws23152-27</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26898</supplierCode>
+<quantity>0</quantity>
 <name>Дудка D3 25000 Strawberry Raspberry Cherry</name>
 </offer>
 <offer id="dub-ws23152-21" available="false">
