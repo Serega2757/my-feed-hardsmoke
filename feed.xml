@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 08.12.2026 02:47:28 (Europe/Kyiv) | офферів: 15576, в наявності: 6897, немає: 8679 -->
-<yml_catalog date="2026-12-08 02:47">
+<!-- Сформовано: 08.12.2026 03:05:59 (Europe/Kyiv) | офферів: 15576, в наявності: 6877, немає: 8699 -->
+<yml_catalog date="2026-12-08 03:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -171463,44 +171463,44 @@
 <quantity>100</quantity>
 <name>Заливка Disposable Puff 10/50 Peach</name>
 </offer>
-<offer id="dub-hd27217" available="true">
+<offer id="dub-hd27217" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27217</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27217</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Grape</name>
 </offer>
-<offer id="dub-hd27218" available="true">
+<offer id="dub-hd27218" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27218</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27218</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Grape Apple</name>
 </offer>
-<offer id="dub-hd27219" available="true">
+<offer id="dub-hd27219" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27219</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27219</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Grape Cherry</name>
 </offer>
-<offer id="dub-hd27220" available="true">
+<offer id="dub-hd27220" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27220</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27220</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Kiwi Passion Fruit Guava</name>
 </offer>
 <offer id="dub-hd27221" available="true">
@@ -171523,14 +171523,14 @@
 <quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Peach ice</name>
 </offer>
-<offer id="dub-hd27223" available="true">
+<offer id="dub-hd27223" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27223</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27223</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Pear Cranberry Lemon</name>
 </offer>
 <offer id="dub-hd27224" available="true">
@@ -171543,34 +171543,34 @@
 <quantity>100</quantity>
 <name>Заливка ELFLIQ 30/50мг Pina Colada</name>
 </offer>
-<offer id="dub-hd27225" available="true">
+<offer id="dub-hd27225" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27225</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27225</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Pink Grapefruit</name>
 </offer>
-<offer id="dub-hd27226" available="true">
+<offer id="dub-hd27226" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27226</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27226</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Sour Apple</name>
 </offer>
-<offer id="dub-hd27227" available="true">
+<offer id="dub-hd27227" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27227</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27227</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Spearmint</name>
 </offer>
 <offer id="dub-hd27228" available="false">
@@ -171583,84 +171583,84 @@
 <quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Strawberry Cherry Lemon</name>
 </offer>
-<offer id="dub-hd27229" available="true">
+<offer id="dub-hd27229" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27229</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27229</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Strawberry ice</name>
 </offer>
-<offer id="dub-hd27230" available="true">
+<offer id="dub-hd27230" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27230</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27230</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Strawberry kiwi</name>
 </offer>
-<offer id="dub-hd27231" available="true">
+<offer id="dub-hd27231" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27231</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27231</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Strawberry Raspberry Cherry Ice</name>
 </offer>
-<offer id="dub-hd27232" available="true">
+<offer id="dub-hd27232" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27232</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27232</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Watermelon</name>
 </offer>
-<offer id="dub-hd27233" available="true">
+<offer id="dub-hd27233" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27233</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27233</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Watermelon Cherry</name>
 </offer>
-<offer id="dub-hd27234" available="true">
+<offer id="dub-hd27234" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27234</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27234</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Watermelon Sour Peach</name>
 </offer>
-<offer id="dub-hd27235" available="true">
+<offer id="dub-hd27235" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27235</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27235</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Wild Berries Baja Splash</name>
 </offer>
-<offer id="dub-hd27207" available="true">
+<offer id="dub-hd27207" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27207</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27207</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Apple Peach</name>
 </offer>
 <offer id="dub-hd27208" available="false">
@@ -171683,34 +171683,34 @@
 <quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Blue Razz Lemonade</name>
 </offer>
-<offer id="dub-hd27210" available="true">
+<offer id="dub-hd27210" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27210</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27210</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Blueberry</name>
 </offer>
-<offer id="dub-hd27211" available="true">
+<offer id="dub-hd27211" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27211</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27211</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Blueberry Sour Raspberry</name>
 </offer>
-<offer id="dub-hd27212" available="true">
+<offer id="dub-hd27212" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27212</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27212</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Cherry</name>
 </offer>
 <offer id="dub-hd27213" available="true">
@@ -171733,14 +171733,14 @@
 <quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Cherry Lemon Peach</name>
 </offer>
-<offer id="dub-hd27215" available="true">
+<offer id="dub-hd27215" available="false">
 <price>169</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27215</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27215</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка ELFLIQ 30/50мг Elf Jack</name>
 </offer>
 <offer id="dub-hd27216" available="true">
