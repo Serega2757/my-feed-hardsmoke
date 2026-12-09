@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 09.12.2026 16:37:07 (Europe/Kyiv) | офферів: 15576, в наявності: 6825, немає: 8751 -->
-<yml_catalog date="2026-12-09 16:37">
+<!-- Сформовано: 09.12.2026 17:05:37 (Europe/Kyiv) | офферів: 15576, в наявності: 6823, немає: 8753 -->
+<yml_catalog date="2026-12-09 17:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184473,14 +184473,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Grape Cherry</name>
 </offer>
-<offer id="dub-ws83959-3" available="true">
-<price>690</price>
+<offer id="dub-ws83959-3" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-3</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-3</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26312</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Grape Ice</name>
 </offer>
 <offer id="dub-ws83959-2" available="false">
@@ -184923,14 +184923,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Blueberry Pear</name>
 </offer>
-<offer id="dub-ws83959-16" available="true">
-<price>685</price>
+<offer id="dub-ws83959-16" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-16</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-16</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26716</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Blueberry Ice</name>
 </offer>
 <offer id="dub-ws83959-17" available="false">
