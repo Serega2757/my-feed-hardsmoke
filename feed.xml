@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 09.12.2026 20:37:12 (Europe/Kyiv) | офферів: 15576, в наявності: 6822, немає: 8754 -->
-<yml_catalog date="2026-12-09 20:37">
+<!-- Сформовано: 09.12.2026 21:05:16 (Europe/Kyiv) | офферів: 15576, в наявності: 6825, немає: 8751 -->
+<yml_catalog date="2026-12-09 21:05">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -166193,14 +166193,14 @@
 <quantity>100</quantity>
 <name>Заливка Aroma MAX 30/50 Cactus Strawberry</name>
 </offer>
-<offer id="dub-aroma-max-30-50-2" available="false">
+<offer id="dub-aroma-max-30-50-2" available="true">
 <price>113</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-aroma-max-30-50-2</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>24549</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Заливка Aroma MAX 30/50 Capitan Black</name>
 </offer>
 <offer id="dub-aroma-max-30-50-3" available="true">
@@ -175013,14 +175013,14 @@
 <quantity>100</quantity>
 <name>Заливка Flip 30/50 Strawberry Mango</name>
 </offer>
-<offer id="dub-hd22007" available="false">
+<offer id="dub-hd22007" available="true">
 <price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd22007</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>22007</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Заливка Flip 30/50 Tobacco</name>
 </offer>
 <offer id="dub-hd25839" available="false">
@@ -176693,14 +176693,14 @@
 <quantity>100</quantity>
 <name>Заливка In Bottle 30/50 Strawberry Milkshake</name>
 </offer>
-<offer id="dub-hd23099" available="false">
+<offer id="dub-hd23099" available="true">
 <price>185</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd23099</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>23099</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Заливка In Bottle 30/50 Sweet Rice</name>
 </offer>
 <offer id="dub-hd23100" available="true">
