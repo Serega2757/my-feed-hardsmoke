@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 10.12.2026 15:06:03 (Europe/Kyiv) | офферів: 15576, в наявності: 6806, немає: 8770 -->
-<yml_catalog date="2026-12-10 15:06">
+<!-- Сформовано: 10.12.2026 15:37:54 (Europe/Kyiv) | офферів: 15576, в наявності: 6805, немає: 8771 -->
+<yml_catalog date="2026-12-10 15:37">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184733,14 +184733,14 @@
 <quantity>0</quantity>
 <name>Дудка 23000 GH Peach</name>
 </offer>
-<offer id="dub-ws83959-31" available="true">
-<price>690</price>
+<offer id="dub-ws83959-31" available="false">
+<price>470</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-31</vendorCode>
-<available>true</available>
-<supplierCode>ws83959-31</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>26722</supplierCode>
+<quantity>0</quantity>
 <name>Дудка 23000 GH Peach Ice</name>
 </offer>
 <offer id="dub-ws83959-22" available="false">
