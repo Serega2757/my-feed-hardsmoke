@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 11.12.2026 18:04:20 (Europe/Kyiv) | офферів: 15603, в наявності: 6817, немає: 8786 -->
-<yml_catalog date="2026-12-11 18:04">
+<!-- Сформовано: 11.12.2026 18:37:28 (Europe/Kyiv) | офферів: 15603, в наявності: 6817, немає: 8786 -->
+<yml_catalog date="2026-12-11 18:37">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -8800,7 +8800,7 @@
 </offer>
 <offer id="27210" available="false">
 <url>https://hardsmoke.store/nabor-dlya-samozamesa-elfliq-blueberry-chernika-50-mg-30-ml</url>
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/27210-800x800.png</picture>
@@ -8943,7 +8943,7 @@
 </offer>
 <offer id="27221" available="false">
 <url>https://hardsmoke.store/nabor-dlya-samozamesa-elfliq-lemon-lime-limon-laym-50-mg-30-ml</url>
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/27221-800x800.png</picture>
@@ -171855,7 +171855,7 @@
 <name>Заливка ELFLIQ 30/50мг Kiwi Passion Fruit Guava</name>
 </offer>
 <offer id="dub-hd27221" available="false">
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27221</vendorCode>
@@ -172035,7 +172035,7 @@
 <name>Заливка ELFLIQ 30/50мг Blue Razz Lemonade</name>
 </offer>
 <offer id="dub-hd27210" available="false">
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27210</vendorCode>
