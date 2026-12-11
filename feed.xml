@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 11.12.2026 14:41:48 (Europe/Kyiv) | офферів: 15603, в наявності: 6836, немає: 8767 -->
-<yml_catalog date="2026-12-11 14:41">
+<!-- Сформовано: 11.12.2026 15:06:06 (Europe/Kyiv) | офферів: 15603, в наявності: 6831, немає: 8772 -->
+<yml_catalog date="2026-12-11 15:06">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -161964,14 +161964,14 @@
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Elfbull Ice</name>
 </offer>
-<offer id="dub-ws39187-12" available="true">
-<price>302</price>
+<offer id="dub-ws39187-12" available="false">
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-12</vendorCode>
-<available>true</available>
-<supplierCode>21068</supplierCode>
-<quantity>100</quantity>
+<available>false</available>
+<supplierCode>ws39187-12</supplierCode>
+<quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Grape</name>
 </offer>
 <offer id="dub-ws39187-32" available="true">
@@ -164554,14 +164554,14 @@
 <quantity>100</quantity>
 <name>Готова заливка Nectar 30/50 Currant Menthol</name>
 </offer>
-<offer id="dub-hd22811" available="true">
+<offer id="dub-hd22811" available="false">
 <price>130</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd22811</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>22811</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Готова заливка Nectar 30/50 Energy</name>
 </offer>
 <offer id="dub-hd22703" available="false">
@@ -166544,14 +166544,14 @@
 <quantity>100</quantity>
 <name>Заливка Aroma MAX 30/50 Cactus Strawberry</name>
 </offer>
-<offer id="dub-aroma-max-30-50-2" available="true">
+<offer id="dub-aroma-max-30-50-2" available="false">
 <price>113</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-aroma-max-30-50-2</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>24549</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Aroma MAX 30/50 Capitan Black</name>
 </offer>
 <offer id="dub-aroma-max-30-50-3" available="true">
@@ -175364,14 +175364,14 @@
 <quantity>100</quantity>
 <name>Заливка Flip 30/50 Strawberry Mango</name>
 </offer>
-<offer id="dub-hd22007" available="true">
+<offer id="dub-hd22007" available="false">
 <price>105</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd22007</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>22007</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Flip 30/50 Tobacco</name>
 </offer>
 <offer id="dub-hd25839" available="false">
@@ -181594,14 +181594,14 @@
 <quantity>100</quantity>
 <name>Заливка Octobar Twins 30/65 Top Berries</name>
 </offer>
-<offer id="dub-hd27869" available="true">
+<offer id="dub-hd27869" available="false">
 <price>109</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27869</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27869</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Octobar Twins 30/65 Tropic Aloe</name>
 </offer>
 <offer id="dub-octob-x-30-4" available="false">
