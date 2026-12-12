@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 12.12.2026 19:05:55 (Europe/Kyiv) | офферів: 15603, в наявності: 6792, немає: 8811 -->
-<yml_catalog date="2026-12-12 19:05">
+<!-- Сформовано: 12.12.2026 19:35:25 (Europe/Kyiv) | офферів: 15603, в наявності: 6796, немає: 8807 -->
+<yml_catalog date="2026-12-12 19:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184325,7 +184325,7 @@
 <name>Дудка 30000Pro КОМБО Strawberry &amp; Grape</name>
 </offer>
 <offer id="dub-ws36341-5" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-5</vendorCode>
@@ -184335,7 +184335,7 @@
 <name>Дудка Duke 30000 Pineapple White Peach</name>
 </offer>
 <offer id="dub-ws36341-2" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-2</vendorCode>
@@ -184344,18 +184344,18 @@
 <quantity>0</quantity>
 <name>Дудка Duke 30000 Grape Pomegranate</name>
 </offer>
-<offer id="dub-ws36341" available="false">
-<price>520</price>
+<offer id="dub-ws36341" available="true">
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>ws36341</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Дудка Duke 30000 Cherry</name>
 </offer>
 <offer id="dub-ws36341-1" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-1</vendorCode>
@@ -184365,7 +184365,7 @@
 <name>Дудка Duke 30000 Cherry Lemon</name>
 </offer>
 <offer id="dub-ws36341-9" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-9</vendorCode>
@@ -184375,7 +184375,7 @@
 <name>Дудка Duke 30000 Watermelon Ice</name>
 </offer>
 <offer id="dub-ws36341-6" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-6</vendorCode>
@@ -184384,28 +184384,28 @@
 <quantity>0</quantity>
 <name>Дудка Duke 30000 Sour Blackberry Ice</name>
 </offer>
-<offer id="dub-ws36341-7" available="false">
-<price>520</price>
+<offer id="dub-ws36341-7" available="true">
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-7</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>ws36341-7</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Дудка Duke 30000 Sour Grape Ice</name>
 </offer>
-<offer id="dub-ws36341-3" available="false">
-<price>520</price>
+<offer id="dub-ws36341-3" available="true">
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-3</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>ws36341-3</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Дудка Duke 30000 Lemon Lime</name>
 </offer>
 <offer id="dub-ws36341-8" available="false">
-<price>520</price>
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-8</vendorCode>
@@ -184414,14 +184414,14 @@
 <quantity>0</quantity>
 <name>Дудка Duke 30000 Strawberry Kiwi</name>
 </offer>
-<offer id="dub-ws36341-4" available="false">
-<price>520</price>
+<offer id="dub-ws36341-4" available="true">
+<price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-4</vendorCode>
-<available>false</available>
+<available>true</available>
 <supplierCode>ws36341-4</supplierCode>
-<quantity>0</quantity>
+<quantity>100</quantity>
 <name>Дудка Duke 30000 Nordic Berry</name>
 </offer>
 <offer id="dub-ws66633-9" available="false">
