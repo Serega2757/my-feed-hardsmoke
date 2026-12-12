@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 12.12.2026 01:34:01 (Europe/Kyiv) | офферів: 15603, в наявності: 6810, немає: 8793 -->
-<yml_catalog date="2026-12-12 01:34">
+<!-- Сформовано: 12.12.2026 02:06:44 (Europe/Kyiv) | офферів: 15603, в наявності: 6810, немає: 8793 -->
+<yml_catalog date="2026-12-12 02:06">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -161765,22 +161765,22 @@
 <name>Готова заливка ELFLIQ 30/50 Apple Pear</name>
 </offer>
 <offer id="dub-ws39187-18" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-18</vendorCode>
 <available>false</available>
-<supplierCode>22934</supplierCode>
+<supplierCode>ws39187-18</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Blackberry Lemon</name>
 </offer>
 <offer id="dub-ws39187-43" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-43</vendorCode>
 <available>false</available>
-<supplierCode>23526</supplierCode>
+<supplierCode>ws39187-43</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Blackcurrant Aniseed</name>
 </offer>
@@ -161795,32 +161795,32 @@
 <name>Готова заливка ELFLIQ 30/50 Blue Razz Ice</name>
 </offer>
 <offer id="dub-ws39187-1" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-1</vendorCode>
 <available>false</available>
-<supplierCode>18701</supplierCode>
+<supplierCode>ws39187-1</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Blue Razz Lemonade</name>
 </offer>
 <offer id="dub-ws39187-2" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-2</vendorCode>
 <available>false</available>
-<supplierCode>18702</supplierCode>
+<supplierCode>ws39187-2</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Blueberry</name>
 </offer>
 <offer id="dub-ws39187-27" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-27</vendorCode>
 <available>false</available>
-<supplierCode>26208</supplierCode>
+<supplierCode>ws39187-27</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Blueberry Raspberry Pomegranate</name>
 </offer>
@@ -161845,12 +161845,12 @@
 <name>Готова заливка ELFLIQ 30/50 Blueberry Sour Raspberry</name>
 </offer>
 <offer id="dub-ws39187-24" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-24</vendorCode>
 <available>false</available>
-<supplierCode>21064</supplierCode>
+<supplierCode>ws39187-24</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cherry</name>
 </offer>
@@ -161865,22 +161865,22 @@
 <name>Готова заливка ELFLIQ 30/50 Cherry Cola</name>
 </offer>
 <offer id="dub-ws39187-29" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-29</vendorCode>
 <available>false</available>
-<supplierCode>26210</supplierCode>
+<supplierCode>ws39187-29</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cherry Lemon Peach</name>
 </offer>
 <offer id="dub-ws39187-23" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-23</vendorCode>
 <available>false</available>
-<supplierCode>21066</supplierCode>
+<supplierCode>ws39187-23</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cola</name>
 </offer>
@@ -161895,32 +161895,32 @@
 <name>Готова заливка ELFLIQ 30/50 Cool Mint</name>
 </offer>
 <offer id="dub-hd18711" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd18711</vendorCode>
 <available>false</available>
-<supplierCode>18711</supplierCode>
+<supplierCode>hd18711</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cotton Candy Ice</name>
 </offer>
 <offer id="dub-ws39187-10" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-10</vendorCode>
 <available>false</available>
-<supplierCode>18704</supplierCode>
+<supplierCode>ws39187-10</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cream Tobacco</name>
 </offer>
 <offer id="dub-hd22936" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd22936</vendorCode>
 <available>false</available>
-<supplierCode>22936</supplierCode>
+<supplierCode>hd22936</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Cuba Tobacco</name>
 </offer>
@@ -161935,12 +161935,12 @@
 <name>Готова заливка ELFLIQ 30/50 Cuban Tobacco</name>
 </offer>
 <offer id="dub-hd26211" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd26211</vendorCode>
 <available>false</available>
-<supplierCode>26211</supplierCode>
+<supplierCode>hd26211</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Double Apple</name>
 </offer>
@@ -161955,22 +161955,22 @@
 <name>Готова заливка ELFLIQ 30/50 Elf Jack</name>
 </offer>
 <offer id="dub-ws39187-8" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-8</vendorCode>
 <available>false</available>
-<supplierCode>18705</supplierCode>
+<supplierCode>ws39187-8</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Elfbull Ice</name>
 </offer>
 <offer id="dub-ws39187-12" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-12</vendorCode>
 <available>false</available>
-<supplierCode>21068</supplierCode>
+<supplierCode>ws39187-12</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Grape</name>
 </offer>
@@ -161985,12 +161985,12 @@
 <name>Готова заливка ELFLIQ 30/50 Grape Cherry</name>
 </offer>
 <offer id="dub-ws39187-51" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-51</vendorCode>
 <available>false</available>
-<supplierCode>26213</supplierCode>
+<supplierCode>ws39187-51</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Green Grape Rose</name>
 </offer>
@@ -162025,22 +162025,22 @@
 <name>Готова заливка ELFLIQ 30/50 Lemon Lime</name>
 </offer>
 <offer id="dub-hd26388" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd26388</vendorCode>
 <available>false</available>
-<supplierCode>26388</supplierCode>
+<supplierCode>hd26388</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Mango Peach</name>
 </offer>
 <offer id="dub-ws39187-11" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-11</vendorCode>
 <available>false</available>
-<supplierCode>21067</supplierCode>
+<supplierCode>ws39187-11</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 PB Cloudd</name>
 </offer>
@@ -162085,12 +162085,12 @@
 <name>Готова заливка ELFLIQ 30/50 Pineapple Ice</name>
 </offer>
 <offer id="dub-ws39187-7" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-7</vendorCode>
 <available>false</available>
-<supplierCode>18707</supplierCode>
+<supplierCode>ws39187-7</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Pink Grapefruit</name>
 </offer>
@@ -162105,12 +162105,12 @@
 <name>Готова заливка ELFLIQ 30/50 Pink Lemonade</name>
 </offer>
 <offer id="dub-ws39187-45" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-45</vendorCode>
 <available>false</available>
-<supplierCode>26389</supplierCode>
+<supplierCode>ws39187-45</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Pink Lemonade Soda</name>
 </offer>
@@ -162135,32 +162135,32 @@
 <name>Готова заливка ELFLIQ 30/50 Rhubarb Snoow</name>
 </offer>
 <offer id="dub-ws39187-57" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-57</vendorCode>
 <available>false</available>
-<supplierCode>22935</supplierCode>
+<supplierCode>ws39187-57</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Rhubarb Snoow</name>
 </offer>
 <offer id="dub-ws39187-11-1" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-11-1</vendorCode>
 <available>false</available>
-<supplierCode>21657</supplierCode>
+<supplierCode>ws39187-11-1</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Snoow Tobacco</name>
 </offer>
 <offer id="dub-ws39187-20" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-20</vendorCode>
 <available>false</available>
-<supplierCode>23528</supplierCode>
+<supplierCode>ws39187-20</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Sour Apple</name>
 </offer>
@@ -162185,12 +162185,12 @@
 <name>Готова заливка ELFLIQ 30/50 Sour Watermelon Gummy</name>
 </offer>
 <offer id="dub-ws39187-5" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-5</vendorCode>
 <available>false</available>
-<supplierCode>18709</supplierCode>
+<supplierCode>ws39187-5</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Spearmint</name>
 </offer>
@@ -162205,62 +162205,62 @@
 <name>Готова заливка ELFLIQ 30/50 Strawberry Banana</name>
 </offer>
 <offer id="dub-ws39187-54" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-54</vendorCode>
 <available>false</available>
-<supplierCode>26218</supplierCode>
+<supplierCode>ws39187-54</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Strawberry Cherry Lemon</name>
 </offer>
 <offer id="dub-ws39187-17" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-17</vendorCode>
 <available>false</available>
-<supplierCode>21070</supplierCode>
+<supplierCode>ws39187-17</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Strawberry Ice</name>
 </offer>
 <offer id="dub-ws39187-21" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-21</vendorCode>
 <available>false</available>
-<supplierCode>21072</supplierCode>
+<supplierCode>ws39187-21</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Strawberry Kiwi</name>
 </offer>
 <offer id="dub-ws39187-22" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-22</vendorCode>
 <available>false</available>
-<supplierCode>23529</supplierCode>
+<supplierCode>ws39187-22</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Strawberry Raspberry Cherry Ice</name>
 </offer>
 <offer id="dub-ws39187-13" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-13</vendorCode>
 <available>false</available>
-<supplierCode>21071</supplierCode>
+<supplierCode>ws39187-13</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Strawberry Snoow</name>
 </offer>
 <offer id="dub-ws39187-6" available="false">
-<price>302</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws39187-6</vendorCode>
 <available>false</available>
-<supplierCode>18710</supplierCode>
+<supplierCode>ws39187-6</supplierCode>
 <quantity>0</quantity>
 <name>Готова заливка ELFLIQ 30/50 Watermelon</name>
 </offer>
@@ -184795,7 +184795,7 @@
 <name>Дудка 23000 GH Pineapple Ice</name>
 </offer>
 <offer id="dub-ws83959-32" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-32</vendorCode>
@@ -184845,7 +184845,7 @@
 <name>Дудка 23000 GH Cherry Cola</name>
 </offer>
 <offer id="dub-ws83959-39" available="false">
-<price>0</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-39</vendorCode>
@@ -184915,7 +184915,7 @@
 <name>Дудка 23000 GH Watermelon Cherry</name>
 </offer>
 <offer id="dub-ws83959-25" available="false">
-<price>685</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-25</vendorCode>
@@ -184965,7 +184965,7 @@
 <name>Дудка 23000 GH Sour Watermelon Candy</name>
 </offer>
 <offer id="dub-ws83959-19" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-19</vendorCode>
@@ -184995,7 +184995,7 @@
 <name>Дудка 23000 GH Kiwi Passion Fruit Guava</name>
 </offer>
 <offer id="dub-ws83959-40" available="false">
-<price>0</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-40</vendorCode>
@@ -185065,7 +185065,7 @@
 <name>Дудка 23000 GH Gummy Bears</name>
 </offer>
 <offer id="dub-ws83959-46" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-46</vendorCode>
@@ -185205,7 +185205,7 @@
 <name>Дудка 23000 GH Pink Lemonade</name>
 </offer>
 <offer id="dub-ws83959-49" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-49</vendorCode>
@@ -185235,7 +185235,7 @@
 <name>Дудка 23000 GH Skittle</name>
 </offer>
 <offer id="dub-ws83959-33" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-33</vendorCode>
@@ -185245,7 +185245,7 @@
 <name>Дудка 23000 GH Black Dragon Ice</name>
 </offer>
 <offer id="dub-ws83959-34" available="false">
-<price>685</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-34</vendorCode>
@@ -185265,7 +185265,7 @@
 <name>Дудка 23000 GH Blueberry Cherry Cranberry</name>
 </offer>
 <offer id="dub-ws83959-38" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-38</vendorCode>
@@ -185335,7 +185335,7 @@
 <name>Дудка 23000 GH Apple Peach</name>
 </offer>
 <offer id="dub-ws83959-23" available="false">
-<price>690</price>
+<price>649</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws83959-23</vendorCode>
@@ -186445,7 +186445,7 @@
 <name>Дудка Lush 40000Pro Pineapple Blackcurrant</name>
 </offer>
 <offer id="dub-ws13748-13" available="false">
-<price>0</price>
+<price>769</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws13748-13</vendorCode>
@@ -186775,7 +186775,7 @@
 <name>Дудка 25000 Tropical Blast</name>
 </offer>
 <offer id="dub-ws49648-44" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-44</vendorCode>
@@ -186785,7 +186785,7 @@
 <name>Дудка 1500 Ultra Banana Ice</name>
 </offer>
 <offer id="dub-ws49648-41" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-41</vendorCode>
@@ -186795,17 +186795,17 @@
 <name>Дудка 1500 Ultra Grape</name>
 </offer>
 <offer id="dub-ws49648-61" available="false">
-<price>306</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-61</vendorCode>
 <available>false</available>
-<supplierCode>27579</supplierCode>
+<supplierCode>ws49648-61</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Ultra Grape Lime</name>
 </offer>
 <offer id="dub-ws49648-48" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-48</vendorCode>
@@ -186815,37 +186815,37 @@
 <name>Дудка 1500 Ultra Grape Raspberry Ice Cream</name>
 </offer>
 <offer id="dub-ws49648-60" available="false">
-<price>306</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-60</vendorCode>
 <available>false</available>
-<supplierCode>27577</supplierCode>
+<supplierCode>ws49648-60</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Ultra Cherry Lemon</name>
 </offer>
 <offer id="dub-hd27400" available="false">
-<price>306</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27400</vendorCode>
 <available>false</available>
-<supplierCode>27400</supplierCode>
+<supplierCode>hd27400</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Ultra Cherry Lemon Peach</name>
 </offer>
 <offer id="dub-hd27397" available="false">
-<price>306</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27397</vendorCode>
 <available>false</available>
-<supplierCode>27397</supplierCode>
+<supplierCode>hd27397</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Ultra Watermelon</name>
 </offer>
 <offer id="dub-ws49648-62" available="false">
-<price>0</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-62</vendorCode>
@@ -186855,7 +186855,7 @@
 <name>Дудка 1500 Ultra Watermelon Lemon</name>
 </offer>
 <offer id="dub-ws49648-65" available="false">
-<price>0</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-65</vendorCode>
@@ -186865,7 +186865,7 @@
 <name>Дудка 1500 Ultra Sour Watermelon Gummy</name>
 </offer>
 <offer id="dub-ws49648-47" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-47</vendorCode>
@@ -186875,7 +186875,7 @@
 <name>Дудка 1500 Ultra Kiwi Passion Fruit Guava</name>
 </offer>
 <offer id="dub-ws49648-43" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-43</vendorCode>
@@ -186885,7 +186885,7 @@
 <name>Дудка 1500 Ultra Coconut Melon</name>
 </offer>
 <offer id="dub-ws49648-6-1" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-6-1</vendorCode>
@@ -186895,7 +186895,7 @@
 <name>Дудка 1500 Ultra Cola</name>
 </offer>
 <offer id="dub-ws49648-46" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-46</vendorCode>
@@ -186905,7 +186905,7 @@
 <name>Дудка 1500 Ultra Strawberry Kiwi</name>
 </offer>
 <offer id="dub-ws49648-45" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-45</vendorCode>
@@ -186925,17 +186925,17 @@
 <name>Дудка 1500 Ultra Blue Sour Raspberry</name>
 </offer>
 <offer id="dub-hd27402" available="false">
-<price>306</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27402</vendorCode>
 <available>false</available>
-<supplierCode>27402</supplierCode>
+<supplierCode>hd27402</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Ultra Blue Razz Lemonade</name>
 </offer>
 <offer id="dub-ws49648-42" available="false">
-<price>290</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-42</vendorCode>
@@ -186945,7 +186945,7 @@
 <name>Дудка 1500 Ultra Blueberry</name>
 </offer>
 <offer id="dub-ws49648-64" available="false">
-<price>0</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-64</vendorCode>
@@ -186955,7 +186955,7 @@
 <name>Дудка 1500 Ultra Blueberry Sour Raspberry</name>
 </offer>
 <offer id="dub-ws49648-63" available="false">
-<price>0</price>
+<price>279</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-63</vendorCode>
@@ -186985,32 +186985,32 @@
 <name>Дудка 1500 Pineapple</name>
 </offer>
 <offer id="dub-hd7606" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7606</vendorCode>
 <available>false</available>
-<supplierCode>7606</supplierCode>
+<supplierCode>hd7606</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Banana Ice</name>
 </offer>
 <offer id="dub-hd7595" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7595</vendorCode>
 <available>false</available>
-<supplierCode>7595</supplierCode>
+<supplierCode>hd7595</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Grape</name>
 </offer>
 <offer id="dub-hd9074" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd9074</vendorCode>
 <available>false</available>
-<supplierCode>9074</supplierCode>
+<supplierCode>hd9074</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Cherry Lemon Peach</name>
 </offer>
@@ -187045,12 +187045,12 @@
 <name>Дудка 1500 Watermelon Lemon</name>
 </offer>
 <offer id="dub-ws49648-52" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-52</vendorCode>
 <available>false</available>
-<supplierCode>7934</supplierCode>
+<supplierCode>ws49648-52</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Kiwi Passion Fruit Guava</name>
 </offer>
@@ -187065,32 +187065,32 @@
 <name>Дудка 1500 Coconut Melon</name>
 </offer>
 <offer id="dub-hd7931" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7931</vendorCode>
 <available>false</available>
-<supplierCode>7931</supplierCode>
+<supplierCode>hd7931</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Cola</name>
 </offer>
 <offer id="dub-hd21791" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd21791</vendorCode>
 <available>false</available>
-<supplierCode>21791</supplierCode>
+<supplierCode>hd21791</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Lychee Blackcurrant</name>
 </offer>
 <offer id="dub-hd21792" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd21792</vendorCode>
 <available>false</available>
-<supplierCode>21792</supplierCode>
+<supplierCode>hd21792</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Mixed Berries</name>
 </offer>
@@ -187115,12 +187115,12 @@
 <name>Дудка 1500 Strawberry Banana</name>
 </offer>
 <offer id="dub-hd8998" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd8998</vendorCode>
 <available>false</available>
-<supplierCode>8998</supplierCode>
+<supplierCode>hd8998</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Strawberry Kiwi</name>
 </offer>
@@ -187135,22 +187135,22 @@
 <name>Дудка 1500 Strawberry Raspberry Cherry Ice</name>
 </offer>
 <offer id="dub-hd7597" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7597</vendorCode>
 <available>false</available>
-<supplierCode>7597</supplierCode>
+<supplierCode>hd7597</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Strawberry Ice Cream</name>
 </offer>
 <offer id="dub-hd7609" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7609</vendorCode>
 <available>false</available>
-<supplierCode>7609</supplierCode>
+<supplierCode>hd7609</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Pink Lemonade</name>
 </offer>
@@ -187175,7 +187175,7 @@
 <name>Дудка 1500 Blue Razz Lemonade</name>
 </offer>
 <offer id="dub-ws49648-49" available="false">
-<price>290</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-49</vendorCode>
@@ -187185,7 +187185,7 @@
 <name>Дудка 1500 Fruit Mix</name>
 </offer>
 <offer id="dub-ws49648-51" available="false">
-<price>0</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws49648-51</vendorCode>
@@ -187195,12 +187195,12 @@
 <name>Дудка 1500 Blueberry</name>
 </offer>
 <offer id="dub-hd21790" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd21790</vendorCode>
 <available>false</available>
-<supplierCode>21790</supplierCode>
+<supplierCode>hd21790</supplierCode>
 <quantity>0</quantity>
 <name>Дудка 1500 Blueberry Bubblegum</name>
 </offer>
@@ -187425,22 +187425,22 @@
 <name>Дудка 8000-CR Double Apple</name>
 </offer>
 <offer id="dub-hd7945" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7945</vendorCode>
 <available>false</available>
-<supplierCode>7945</supplierCode>
+<supplierCode>hd7945</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Banana Ice</name>
 </offer>
 <offer id="dub-hd7937" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7937</vendorCode>
 <available>false</available>
-<supplierCode>7937</supplierCode>
+<supplierCode>hd7937</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Grape</name>
 </offer>
@@ -187455,7 +187455,7 @@
 <name>Дудка LUX 1500 Grape Energy</name>
 </offer>
 <offer id="dub-ws79919-22" available="false">
-<price>0</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws79919-22</vendorCode>
@@ -187465,22 +187465,22 @@
 <name>Дудка LUX 1500 Watermelon</name>
 </offer>
 <offer id="dub-hd7944" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7944</vendorCode>
 <available>false</available>
-<supplierCode>7944</supplierCode>
+<supplierCode>hd7944</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Sour Apple</name>
 </offer>
 <offer id="dub-hd7943" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7943</vendorCode>
 <available>false</available>
-<supplierCode>7943</supplierCode>
+<supplierCode>hd7943</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Kiwi Passion Fruit Guava</name>
 </offer>
@@ -187495,7 +187495,7 @@
 <name>Дудка LUX 1500 Mango Peach Watermelon</name>
 </offer>
 <offer id="dub-ws79919-7" available="false">
-<price>290</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws79919-7</vendorCode>
@@ -187505,22 +187505,22 @@
 <name>Дудка LUX 1500 Strawberry Banana</name>
 </offer>
 <offer id="dub-hd7612" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7612</vendorCode>
 <available>false</available>
-<supplierCode>7612</supplierCode>
+<supplierCode>hd7612</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Strawberry Grape</name>
 </offer>
 <offer id="dub-hd7942" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd7942</vendorCode>
 <available>false</available>
-<supplierCode>7942</supplierCode>
+<supplierCode>hd7942</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Strawberry Energy</name>
 </offer>
@@ -187545,12 +187545,12 @@
 <name>Дудка LUX 1500 Blue Razz Lemonade</name>
 </offer>
 <offer id="dub-ws79919-21" available="false">
-<price>306</price>
+<price>259</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws79919-21</vendorCode>
 <available>false</available>
-<supplierCode>7936</supplierCode>
+<supplierCode>ws79919-21</supplierCode>
 <quantity>0</quantity>
 <name>Дудка LUX 1500 Blueberry</name>
 </offer>
