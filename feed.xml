@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 12.12.2026 11:35:28 (Europe/Kyiv) | офферів: 15603, в наявності: 6809, немає: 8794 -->
-<yml_catalog date="2026-12-12 11:35">
+<!-- Сформовано: 12.12.2026 12:04:09 (Europe/Kyiv) | офферів: 15603, в наявності: 6808, немає: 8795 -->
+<yml_catalog date="2026-12-12 12:04">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -163604,14 +163604,14 @@
 <quantity>100</quantity>
 <name>Готова заливка Lucky 30/50 Cola</name>
 </offer>
-<offer id="dub-hd19603" available="true">
+<offer id="dub-hd19603" available="false">
 <price>152</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd19603</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>19603</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Готова заливка Lucky 30/50 Cold Mango</name>
 </offer>
 <offer id="dub-hd25973" available="true">
