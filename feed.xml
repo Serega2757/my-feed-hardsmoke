@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 13.12.2026 17:05:43 (Europe/Kyiv) | офферів: 15603, в наявності: 6781, немає: 8822 -->
-<yml_catalog date="2026-12-13 17:05">
+<!-- Сформовано: 13.12.2026 17:35:36 (Europe/Kyiv) | офферів: 15603, в наявності: 6779, немає: 8824 -->
+<yml_catalog date="2026-12-13 17:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -51568,16 +51568,16 @@
 <name>Vaporesso XROS 3 Nano Kit 1000 Silver (Металік, з картриджем) Багаторазовий POD</name>
 <description><![CDATA[<h2>Особливості Vaporesso XROS 3 Nano Kit Silver</h2> <p>Електронна сигарета Vaporesso XROS 3 Nano Silver — ідеальний представник серії XROS для тих, хто цінує компактність, мобільність і лаконічний дизайн, але не готовий жертвувати продуктивністю.</p> <p>Пристрій виконано у форматі “нано-куба” — зі вкороченим корпусом, який легко поміщається в кишені, не випирає і не заважає під час руху.</p> <p>Таке рішення підійде тим, хто шукає надійного супутника на щодень — для прогулянки, поїздки або робочого дня у ритмі міста.</p> <p>Попри відсутність дисплея, под-система отримала все необхідне для комфортного паріння: індикатор стану на корпусі, що повідомляє кольором про поточний заряд, регулювання затяжки за допомогою бокового слайдера і сумісність з усіма актуальними картриджами XROS.</p> <p>Усе просто, зрозуміло й зручно.</p> <h2>Дизайн і ергономіка</h2> <p><img alt="POD Vaporesso XROS 3 Nano Kit 1000 Silver" class="img-responsive-left" height="400" src="https://hardsmoke.store/image/cache/webp/catalog/pod-sistemu/Vaporesso%20XROS%203%20Nano%20Kit%201000/vaporesso-xros-3-nano-pod-kit__2-800x800product_popup.webp" width="400">Електронка XROS 3 Nano Silver вирізняється завдяки матовому металевому корпусу глибокого темно-синього відтінку. Поверхня не збирає відбитки, приємно відчувається в руці й добре виглядає за будь-якого освітлення.</img></p> <p>Корпус компактний, але зібраний щільно: нічого не скрипить, не люфтить, а матеріали здаються надійними — як у старших моделей лінійки. ]]></description>
 </offer>
-<offer id="20939" available="true">
+<offer id="20939" available="false">
 <url>https://hardsmoke.store/vaporesso-xros-3-nano-kit-1000-vital-orange-oranjevyiy-s-kartridjem-mnogorazovyiy-pod</url>
 <price>554</price>
 <currencyId>UAH</currencyId>
 <categoryId>4</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/20939-800x800.png</picture>
 <vendorCode>hd20939</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>20939</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Vaporesso XROS 3 Nano Kit 1000 Vital Orange (Помаранчевий, з картриджем) Багаторазовий POD</name>
 <description><![CDATA[<h2>Особливості Vaporesso XROS 3 Nano Kit Vital Orange</h2> <p>Електронна сигарета Vaporesso XROS 3 Nano Vital Orange — ідеальний представник серії XROS для тих, хто цінує компактність, мобільність і лаконічний дизайн, але не готовий жертвувати продуктивністю.</p> <p>Пристрій виконано у форматі “нано-куба” — зі вкороченим корпусом, який легко поміщається в кишені, не випирає і не заважає під час руху.</p> <p>Таке рішення підійде тим, хто шукає надійного супутника на щодень — для прогулянки, поїздки або робочого дня у ритмі міста.</p> <p>Попри відсутність дисплея, под-система отримала все необхідне для комфортного паріння: індикатор стану на корпусі, що повідомляє кольором про поточний заряд, регулювання затяжки за допомогою бокового слайдера і сумісність з усіма актуальними картриджами XROS.</p> <p>Усе просто, зрозуміло й зручно.</p> <h2>Дизайн і ергономіка</h2> <p><img alt="POD Vaporesso XROS 3 Nano Kit 1000 Vital Orange" class="img-responsive-left" height="400" src="https://hardsmoke.store/image/cache/webp/catalog/pod-sistemu/Vaporesso%20XROS%203%20Nano%20Kit%201000/vaporesso-xros-3-nano-pod-kit__2-800x800product_popup.webp" width="400">Електронка XROS 3 Nano Vital Orange вирізняється завдяки матовому металевому корпусу глибокого темно-синього відтінку. Поверхня не збирає відбитки, приємно відчувається в руці й добре виглядає за будь-якого освітлення.</img></p> <p>Корпус компактний, але зібраний щільно: нічого не скрипить, не люфтить, а матеріали здаються надійними — як у с]]></description>
 </offer>
@@ -53271,16 +53271,16 @@
 <name>Vaporesso XROS Mini Kit 1000 Sakura Pink (Рожевий, з картриджем) Багаторазовий POD</name>
 <description><![CDATA[<h2>Особливості Vaporesso XROS Mini Kit Sakura Pink</h2> <p>Подік Vaporesso XROS Mini Sakura Pink — створений для тих, хто шукає максимально просте, але стильне рішення для щоденного паріння.</p> <p>Модель ідеально підходить для новачків, але й досвідчені користувачі оцінять її стабільність, надійність і гідну передачу смаку.</p> <p>Пристрій працює лише від затяжки, не потребує жодних налаштувань і при цьому оснащений ємним акумулятором на 1000 мАг — заряду вистачає на повноцінний день без підзарядки.</p> <p>Корпус пода виконаний у вишуканому бронзово-золотому кольорі, а текстурована поверхня не лише приємна на дотик, а й надає пристрою преміального вигляду.</p> <p>Усе виглядає строго та стильно, без перевантаження зайвими декоративними елементами.</p> <h2>Дизайн і зручність використання</h2> <p><img alt="POD Vaporesso XROS Mini Kit 1000 Sakura Pink" class="img-responsive-left" height="400" src="https://hardsmoke.store/image/cache/webp/catalog/pod-sistemu/Vaporesso%20XROS%20Mini%20Kit%201000/Vaporesso-XROS-Mini-Pod-Kit-1000-(3)-800x800product_popup.webp" width="400">Багаторазка XROS Mini — створена з акцентом на компактність та ергономіку.</img></p> <p>Його витягнутий, але вузький корпус зручно лягає в руку, легко поміщається в кишеню і зовсім не відчувається під час повсякденного носіння.</p> <p>Вага мінімальна, а збірка — щільна, без люфтів і скрипів.</p> <p>Модель позбавлена кнопок і екранів, що робить її максимально інтуїтивною: затягнувся — пара пішла. Такий підхід особл]]></description>
 </offer>
-<offer id="21801" available="true">
+<offer id="21801" available="false">
 <url>https://hardsmoke.store/vaporesso-xros-mini-kit-1000-sierra-blue-biryuzovyiy-s-kartridjem-08-om-mnogorazovyiy-pod</url>
 <price>431</price>
 <currencyId>UAH</currencyId>
 <categoryId>4</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/21801-800x800.png</picture>
 <vendorCode>hd21801</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>21801</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Vaporesso XROS Mini Kit 1000 Sierra Blue (Бірюзовий, з картриджем 0.8 Ом) Багаторазовий POD</name>
 <description><![CDATA[<h2>Особливості Vaporesso XROS Mini Kit Sierra Blue</h2> <p>Подік Vaporesso XROS Mini Sierra Blue — створений для тих, хто шукає максимально просте, але стильне рішення для щоденного паріння.</p> <p>Модель ідеально підходить для новачків, але й досвідчені користувачі оцінять її стабільність, надійність і гідну передачу смаку.</p> <p>Пристрій працює лише від затяжки, не потребує жодних налаштувань і при цьому оснащений ємним акумулятором на 1000 мАг — заряду вистачає на повноцінний день без підзарядки.</p> <p>Корпус пода виконаний у вишуканому бронзово-золотому кольорі, а текстурована поверхня не лише приємна на дотик, а й надає пристрою преміального вигляду.</p> <p>Усе виглядає строго та стильно, без перевантаження зайвими декоративними елементами.</p> <h2>Дизайн і зручність використання</h2> <p><img alt="POD Vaporesso XROS Mini Kit 1000 Sierra Blue" class="img-responsive-left" height="400" src="https://hardsmoke.store/image/cache/webp/catalog/pod-sistemu/Vaporesso%20XROS%20Mini%20Kit%201000/Vaporesso-XROS-Mini-Pod-Kit-1000-(3)-800x800product_popup.webp" width="400">Багаторазка XROS Mini — створена з акцентом на компактність та ергономіку.</img></p> <p>Його витягнутий, але вузький корпус зручно лягає в руку, легко поміщається в кишеню і зовсім не відчувається під час повсякденного носіння.</p> <p>Вага мінімальна, а збірка — щільна, без люфтів і скрипів.</p> <p>Модель позбавлена кнопок і екранів, що робить її максимально інтуїтивною: затягнувся — пара пішла. Такий підхід особл]]></description>
 </offer>
