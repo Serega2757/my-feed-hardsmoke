@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 14.12.2026 21:04:53 (Europe/Kyiv) | офферів: 15603, в наявності: 6744, немає: 8859 -->
-<yml_catalog date="2026-12-14 21:04">
+<!-- Сформовано: 14.12.2026 21:34:12 (Europe/Kyiv) | офферів: 15603, в наявності: 6744, немає: 8859 -->
+<yml_catalog date="2026-12-14 21:34">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -8839,7 +8839,7 @@
 </offer>
 <offer id="27213" available="false">
 <url>https://hardsmoke.store/nabor-dlya-samozamesa-elfliq-cherry-cola-vishnevaya-kola-50-mg-30-ml</url>
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://hardsmoke.store/image/cache/catalog/exist/27213-800x800.png</picture>
@@ -172065,7 +172065,7 @@
 <name>Заливка ELFLIQ 30/50мг Cherry</name>
 </offer>
 <offer id="dub-hd27213" available="false">
-<price>169</price>
+<price>139</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd27213</vendorCode>
