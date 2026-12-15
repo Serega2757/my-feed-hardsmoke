@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 15.12.2026 02:54:36 (Europe/Kyiv) | офферів: 15603, в наявності: 6738, немає: 8865 -->
-<yml_catalog date="2026-12-15 02:54">
+<!-- Сформовано: 15.12.2026 03:10:09 (Europe/Kyiv) | офферів: 15603, в наявності: 6735, немає: 8868 -->
+<yml_catalog date="2026-12-15 03:10">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -169804,14 +169804,14 @@
 <quantity>0</quantity>
 <name>Заливка Chaser Lux 30/65 Turbo Mint</name>
 </offer>
-<offer id="dub-char-lux-30-3-2" available="true">
+<offer id="dub-char-lux-30-3-2" available="false">
 <price>186</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-char-lux-30-3-2</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>25479</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Chaser Lux 30/65 Vitamin</name>
 </offer>
 <offer id="dub-char-lux-30-6-2" available="false">
@@ -173804,24 +173804,24 @@
 <quantity>0</quantity>
 <name>Заливка Flavorlab FL350 MINI 15 Strawberry Apricot Mango</name>
 </offer>
-<offer id="dub-fl-mini-15-11" available="true">
+<offer id="dub-fl-mini-15-11" available="false">
 <price>87</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-fl-mini-15-11</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>24446</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Flavorlab FL350 MINI 15 Triple Red Fruit</name>
 </offer>
-<offer id="dub-fl-mini-15-1" available="true">
+<offer id="dub-fl-mini-15-1" available="false">
 <price>87</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-fl-mini-15-1</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>24445</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Flavorlab FL350 MINI 15 Blackberry Grape</name>
 </offer>
 <offer id="dub-fl-mini-15-2" available="true">
