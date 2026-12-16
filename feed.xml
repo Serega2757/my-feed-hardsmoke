@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 16.12.2026 20:35:43 (Europe/Kyiv) | офферів: 15603, в наявності: 6699, немає: 8904 -->
-<yml_catalog date="2026-12-16 20:35">
+<!-- Сформовано: 16.12.2026 21:03:38 (Europe/Kyiv) | офферів: 15603, в наявності: 6697, немає: 8906 -->
+<yml_catalog date="2026-12-16 21:03">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -158834,14 +158834,14 @@
 <quantity>100</quantity>
 <name>Готова заливка Creepy 30/50 Bubble Gum</name>
 </offer>
-<offer id="dub-hd23269" available="true">
+<offer id="dub-hd23269" available="false">
 <price>130</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-hd23269</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>23269</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Готова заливка Creepy 30/50 Cherry</name>
 </offer>
 <offer id="dub-hd23491" available="true">
@@ -163204,14 +163204,14 @@
 <quantity>0</quantity>
 <name>Готова заливка Lucky 15/50 Blue Razz</name>
 </offer>
-<offer id="dub-lucky-15-4" available="true">
+<offer id="dub-lucky-15-4" available="false">
 <price>76</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-lucky-15-4</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>20224</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Готова заливка Lucky 15/50 Blueberry</name>
 </offer>
 <offer id="dub-lucky-15-5" available="true">
