@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 18.12.2026 09:03:43 (Europe/Kyiv) | офферів: 15603, в наявності: 6682, немає: 8921 -->
-<yml_catalog date="2026-12-18 09:03">
+<!-- Сформовано: 18.12.2026 09:35:29 (Europe/Kyiv) | офферів: 15603, в наявності: 6681, немає: 8922 -->
+<yml_catalog date="2026-12-18 09:35">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184414,14 +184414,14 @@
 <quantity>0</quantity>
 <name>Дудка Duke 30000 Strawberry Kiwi</name>
 </offer>
-<offer id="dub-ws36341-4" available="true">
+<offer id="dub-ws36341-4" available="false">
 <price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-4</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>ws36341-4</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Дудка Duke 30000 Nordic Berry</name>
 </offer>
 <offer id="dub-ws66633-9" available="false">
