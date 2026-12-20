@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 20.12.2026 20:35:15 (Europe/Kyiv) | офферів: 15603, в наявності: 6656, немає: 8947 -->
-<yml_catalog date="2026-12-20 20:35">
+<!-- Сформовано: 20.12.2026 21:03:57 (Europe/Kyiv) | офферів: 15603, в наявності: 6655, немає: 8948 -->
+<yml_catalog date="2026-12-20 21:03">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -180774,14 +180774,14 @@
 <quantity>100</quantity>
 <name>Заливка Octobar NFT 30/50 Polar Mint Ice</name>
 </offer>
-<offer id="dub-octob-30-15" available="true">
+<offer id="dub-octob-30-15" available="false">
 <price>134</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-octob-30-15</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27903</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Octobar NFT 30/50 Sour Apple</name>
 </offer>
 <offer id="dub-octob-30-16" available="false">
