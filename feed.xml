@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 20.12.2026 18:38:38 (Europe/Kyiv) | офферів: 15603, в наявності: 6658, немає: 8945 -->
-<yml_catalog date="2026-12-20 18:38">
+<!-- Сформовано: 20.12.2026 19:04:29 (Europe/Kyiv) | офферів: 15603, в наявності: 6657, немає: 8946 -->
+<yml_catalog date="2026-12-20 19:04">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -184384,14 +184384,14 @@
 <quantity>0</quantity>
 <name>Дудка Duke 30000 Sour Blackberry Ice</name>
 </offer>
-<offer id="dub-ws36341-7" available="true">
+<offer id="dub-ws36341-7" available="false">
 <price>740</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-ws36341-7</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>ws36341-7</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Дудка Duke 30000 Sour Grape Ice</name>
 </offer>
 <offer id="dub-ws36341-3" available="false">
