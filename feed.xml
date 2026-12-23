@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Сформовано: 23.12.2026 10:33:46 (Europe/Kyiv) | офферів: 15603, в наявності: 6627, немає: 8976 -->
-<yml_catalog date="2026-12-23 10:33">
+<!-- Сформовано: 23.12.2026 11:06:01 (Europe/Kyiv) | офферів: 15603, в наявності: 6625, немає: 8978 -->
+<yml_catalog date="2026-12-23 11:06">
 <shop>
 <name>My Shop</name>
 <company>My Company</company>
@@ -18015,16 +18015,16 @@
 <name>Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 10 мл)</name>
 <description><![CDATA[<h2>Огляд: Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 10 мл)</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p><b>Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 10 мл)</b> надає вейперам унікальні смакові відчуття. Ця жижа ідеально підходить для багаторазових вейпів завдяки своїй оптимальній густоті, безпечному складу та приємному аромату, відкриваючи нові грані смаку.</p> <p>Оптимальний баланс компонентів гарантує стабільне пароутворення та рівномірне розкриття смаку. Відмінний вибір для щоденного ширяння. </p> <p>Гарантія якості та сертифікований склад – ключові переваги рідин, представлених у нашій наявності. </p> </div> <img alt="Купити Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 10 мл) недорого" src="/images/zhidkost_1.JPG"/> </div> <h2>Склад рідини</h2> <div class="text-block-wrap"> <img alt="Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 10 мл) з доставкою від Hardsmoke" src="/images/zhidkost_2.JPG"/> <div> <p>Жижа від <b>Octobar</b> складається з натуральних компонентів, які мінімально впливають на здоров'я користувача:</p> <ul> <li><b>Соловий нікотин:</b> очищений від смол та хімічних добавок, забезпечує необхідний рівень нікотину.</li> <li><b>Гліцерин:</b> створює густу та ароматну пару.</li> <li><b>Пропіленгліколь:</b> пом'якшує смак і усуває гіркоту.</li> <li><b>Ароматизатори:</b> додають]]></description>
 </offer>
-<offer id="27776" available="true">
+<offer id="27776" available="false">
 <url>https://hardsmoke.site/nabor-dlya-samozamesa-octobar-fresh---sour-green-apple-zelenoe-yabloko-50-mg-30-ml</url>
 <price>134</price>
 <currencyId>UAH</currencyId>
 <categoryId>1</categoryId>
 <picture>https://hardsmoke.site/image/cache/catalog/exist/27776-400x400.png</picture>
 <vendorCode>octob-fresh-30-50-4</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27776</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 30 мл)</name>
 <description><![CDATA[<h2>Огляд: Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 30 мл)</h2> <div class="text-block-wrap text-block-wrap-first"> <div> <p><b>Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 30 мл)</b> надає вейперам унікальні смакові відчуття. Ця жижа ідеально підходить для багаторазових вейпів завдяки своїй оптимальній густоті, безпечному складу та приємному аромату, відкриваючи нові грані смаку.</p> <p>Оптимальний баланс компонентів гарантує стабільне пароутворення та рівномірне розкриття смаку. Відмінний вибір для щоденного ширяння. </p> <p>Гарантія якості та сертифікований склад – ключові переваги рідин, представлених у нашій наявності. </p> </div> <img alt="Купити Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 30 мл) недорого" src="/images/zhidkost_1.JPG"/> </div> <h2>Склад рідини</h2> <div class="text-block-wrap"> <img alt="Набір для самозамішування Octobar Fresh &amp; Sour Green Apple (Зелене Яблуко, 50 мг, 30 мл) з доставкою від Hardsmoke" src="/images/zhidkost_2.JPG"/> <div> <p>Жижа від <b>Octobar</b> складається з натуральних компонентів, які мінімально впливають на здоров'я користувача:</p> <ul> <li><b>Соловий нікотин:</b> очищений від смол та хімічних добавок, забезпечує необхідний рівень нікотину.</li> <li><b>Гліцерин:</b> створює густу та ароматну пару.</li> <li><b>Пропіленгліколь:</b> пом'якшує смак і усуває гіркоту.</li> <li><b>Ароматизатори:</b> додають]]></description>
 </offer>
@@ -180334,14 +180334,14 @@
 <quantity>100</quantity>
 <name>Заливка Octobar Fresh &amp; Sour 30/50 Cranberry Cherry Soda</name>
 </offer>
-<offer id="dub-octob-fresh-30-50-4" available="true">
+<offer id="dub-octob-fresh-30-50-4" available="false">
 <price>134</price>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <vendorCode>dub-octob-fresh-30-50-4</vendorCode>
-<available>true</available>
+<available>false</available>
 <supplierCode>27776</supplierCode>
-<quantity>100</quantity>
+<quantity>0</quantity>
 <name>Заливка Octobar Fresh &amp; Sour 30/50 Green Apple</name>
 </offer>
 <offer id="dub-octob-fresh-30-50-5" available="true">
